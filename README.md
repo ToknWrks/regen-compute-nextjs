@@ -8,7 +8,21 @@ Next.js middleware that automatically retires verified ecological credits after 
 npm install @toknwrks/regen-compute-nextjs @toknwrks/regen-compute-client
 ```
 
-Get an API key at [compute.regen.network](https://compute.regen.network).
+## Setup
+
+Get an API key at [compute.regen.network](https://compute.regen.network), then add it to your environment:
+
+**Local development** — add to `.env.local`:
+```
+REGEN_API_KEY=rfa_...
+```
+
+**Production** — add `REGEN_API_KEY` as an environment variable in your hosting platform:
+- **Vercel**: Project Settings → Environment Variables
+- **Netlify**: Site Settings → Environment Variables
+- **Railway / Render / Fly.io**: your project's environment/secrets settings
+
+> The API key is only ever used server-side inside your route handler. It is never exposed to the browser.
 
 ## Usage
 
