@@ -1,0 +1,46 @@
+{
+  "name": "@toknwrks/regen-compute-nextjs",
+  "version": "0.1.0",
+  "description": "Next.js middleware for automatic ecological credit retirement on every AI response",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "regen-network",
+    "ecological-credits",
+    "regenerative-ai",
+    "nextjs",
+    "middleware",
+    "climate",
+    "ai"
+  ],
+  "author": "ToknWrks",
+  "license": "Apache-2.0",
+  "peerDependencies": {
+    "@toknwrks/regen-compute-client": "^0.1.0"
+  },
+  "devDependencies": {
+    "@toknwrks/regen-compute-client": "^0.1.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ToknWrks/regen-compute-nextjs.git"
+  },
+  "homepage": "https://compute.regen.network/developers"
+}
